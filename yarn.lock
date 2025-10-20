@@ -962,6 +962,11 @@
   resolved "https://registry.yarnpkg.com/@tanstack/history/-/history-1.129.7.tgz#aef0836a260f859ad564394b732814b5ad313d2d"
   integrity sha512-I3YTkbe4RZQN54Qw4+IUhOjqG2DdbG2+EBWuQfew4MEk0eddLYAQVa50BZVww4/D2eh5I9vEk2Fd1Y0Wty7pug==
 
+"@tanstack/history@1.133.3":
+  version "1.133.3"
+  resolved "https://registry.yarnpkg.com/@tanstack/history/-/history-1.133.3.tgz#dd870d791ac451b1b1121af3d6d27b618e999e02"
+  integrity sha512-zFQnGdX0S4g5xRuS+95iiEXM+qlGvYG7ksmOKx7LaMv60lDWa0imR8/24WwXXvBWJT1KnwVdZcjvhCwz9IiJCw==
+
 "@tanstack/react-router@^1.128.0":
   version "1.129.7"
   resolved "https://registry.yarnpkg.com/@tanstack/react-router/-/react-router-1.129.7.tgz#e55f9a3f88cc138bbdc2215716850e2c71b55657"
@@ -982,7 +987,7 @@
     "@tanstack/store" "0.7.2"
     use-sync-external-store "^1.5.0"
 
-"@tanstack/router-core@1.129.7", "@tanstack/router-core@^1.129.7":
+"@tanstack/router-core@1.129.7":
   version "1.129.7"
   resolved "https://registry.yarnpkg.com/@tanstack/router-core/-/router-core-1.129.7.tgz#ecf880afa83160db741a2ee7049c1a25bbaf2274"
   integrity sha512-k79Bd95XwHClSHep7UBdGRiY9y0uOMRpdUyOzcnnuOjKs11Fy+f4/PbKH5p2XDXLnVwMKkHLb72dSnSQ9mbnGw==
@@ -995,14 +1000,27 @@
     tiny-invariant "^1.3.3"
     tiny-warning "^1.0.3"
 
-"@tanstack/router-generator@1.129.7":
-  version "1.129.7"
-  resolved "https://registry.yarnpkg.com/@tanstack/router-generator/-/router-generator-1.129.7.tgz#b7d7218d2380ef09a8db01e82f8bceeae01c857b"
-  integrity sha512-W1IYDEq10GgGkJnh5iK+7q7DrZuKz2svUlJlDqJms6Nc+kyV8dIycDyU7jare+W6o65O74jpm/RUIjKoL3Jz1Q==
+"@tanstack/router-core@1.133.15":
+  version "1.133.15"
+  resolved "https://registry.yarnpkg.com/@tanstack/router-core/-/router-core-1.133.15.tgz#d396b585ec77ea35081193b63e4ca4ce1eac6983"
+  integrity sha512-ZWAmoFcgi27Ojv2FH3Dq3D6Vt73LswdTnA1tyHShNWQf7wOMH/VKKB9JxiXJqpLTK4NJqpnUp/x0/3nvmdrIqg==
   dependencies:
-    "@tanstack/router-core" "^1.129.7"
-    "@tanstack/router-utils" "1.129.7"
-    "@tanstack/virtual-file-routes" "^1.129.7"
+    "@tanstack/history" "1.133.3"
+    "@tanstack/store" "^0.7.0"
+    cookie-es "^2.0.0"
+    seroval "^1.3.2"
+    seroval-plugins "^1.3.2"
+    tiny-invariant "^1.3.3"
+    tiny-warning "^1.0.3"
+
+"@tanstack/router-generator@1.133.15":
+  version "1.133.15"
+  resolved "https://registry.yarnpkg.com/@tanstack/router-generator/-/router-generator-1.133.15.tgz#a5d6d4c00b576cee5d547dcbe5d4607ef541084c"
+  integrity sha512-TXI07UzV5t1j1LeJ2eOErV9TxvzBRx2oSCEmkVaWMXaGKuQL7I4VB9e9w15ylHnvCO2Z/4DgIhUVF6h9/ZS3Mw==
+  dependencies:
+    "@tanstack/router-core" "1.133.15"
+    "@tanstack/router-utils" "1.133.3"
+    "@tanstack/virtual-file-routes" "1.133.3"
     prettier "^3.5.0"
     recast "^0.23.11"
     source-map "^0.7.4"
@@ -1010,9 +1028,9 @@
     zod "^3.24.2"
 
 "@tanstack/router-plugin@^1.128.0":
-  version "1.129.7"
-  resolved "https://registry.yarnpkg.com/@tanstack/router-plugin/-/router-plugin-1.129.7.tgz#8b67ed96aed68c21aee0759c3322927faa6fce93"
-  integrity sha512-/DDym7f+2sUxm/WNS7dZ03NZBczv//B6jCYcZQd3iBJij4THp+ChqeYjWzIZIu6oAKn9UTMniKMi1Lk5g3CGsw==
+  version "1.133.15"
+  resolved "https://registry.yarnpkg.com/@tanstack/router-plugin/-/router-plugin-1.133.15.tgz#894c484896e91d9637b659e7a2f6c5b492ce42cd"
+  integrity sha512-c3m7Pfuth/TXiRol0OpTw+cJyE7RxJpiMXDLooCiZgRDu2VhyXaanPLuuti9vyZiVdSrVZTQ7tJBFABymWbX5w==
   dependencies:
     "@babel/core" "^7.27.7"
     "@babel/plugin-syntax-jsx" "^7.27.1"
@@ -1020,19 +1038,19 @@
     "@babel/template" "^7.27.2"
     "@babel/traverse" "^7.27.7"
     "@babel/types" "^7.27.7"
-    "@tanstack/router-core" "^1.129.7"
-    "@tanstack/router-generator" "1.129.7"
-    "@tanstack/router-utils" "1.129.7"
-    "@tanstack/virtual-file-routes" "^1.129.7"
+    "@tanstack/router-core" "1.133.15"
+    "@tanstack/router-generator" "1.133.15"
+    "@tanstack/router-utils" "1.133.3"
+    "@tanstack/virtual-file-routes" "1.133.3"
     babel-dead-code-elimination "^1.0.10"
     chokidar "^3.6.0"
     unplugin "^2.1.2"
     zod "^3.24.2"
 
-"@tanstack/router-utils@1.129.7":
-  version "1.129.7"
-  resolved "https://registry.yarnpkg.com/@tanstack/router-utils/-/router-utils-1.129.7.tgz#10c29445c55fa066550faf019b01d777ad3f193d"
-  integrity sha512-I2OyQF5U6sxHJApXKCUmCncTHKcpj4681FwyxpYg5QYOatHcn/zVMl7Rj4h36fu8/Lo2ZRLxUMd5kmXgp5Pb/A==
+"@tanstack/router-utils@1.133.3":
+  version "1.133.3"
+  resolved "https://registry.yarnpkg.com/@tanstack/router-utils/-/router-utils-1.133.3.tgz#b2e7cbceb3cdff9e33a6bb7e473cdff96741fad2"
+  integrity sha512-miPFlt0aG6ID5VDolYuRXgLS7cofvbZGMvHwf2Wmyxjo6GLp/kxxpkQrfM4T1I5cwjwYZZAQmdUKbVHwFZz9sQ==
   dependencies:
     "@babel/core" "^7.27.4"
     "@babel/generator" "^7.27.5"
@@ -1040,16 +1058,18 @@
     "@babel/preset-typescript" "^7.27.1"
     ansis "^4.1.0"
     diff "^8.0.2"
+    pathe "^2.0.3"
+    tinyglobby "^0.2.15"
 
 "@tanstack/store@0.7.2", "@tanstack/store@^0.7.0":
   version "0.7.2"
   resolved "https://registry.yarnpkg.com/@tanstack/store/-/store-0.7.2.tgz#2e04dac17f7d904539eeb797d8ba0058cee4edf7"
   integrity sha512-RP80Z30BYiPX2Pyo0Nyw4s1SJFH2jyM6f9i3HfX4pA+gm5jsnYryscdq2aIQLnL4TaGuQMO+zXmN9nh1Qck+Pg==
 
-"@tanstack/virtual-file-routes@^1.129.7":
-  version "1.129.7"
-  resolved "https://registry.yarnpkg.com/@tanstack/virtual-file-routes/-/virtual-file-routes-1.129.7.tgz#80551059bb653199f1230531f3bf4a2a5114dd2c"
-  integrity sha512-a+MxoAXG+Sq94Jp67OtveKOp2vQq75AWdVI8DRt6w19B0NEqpfm784FTLbVp/qdR1wmxCOmKAvElGSIiBOx5OQ==
+"@tanstack/virtual-file-routes@1.133.3":
+  version "1.133.3"
+  resolved "https://registry.yarnpkg.com/@tanstack/virtual-file-routes/-/virtual-file-routes-1.133.3.tgz#c6ad5165737073e602159f818416d8bf46a5c0b8"
+  integrity sha512-6d2AP9hAjEi8mcIew2RkxBX+wClH1xedhfaYhs8fUiX+V2Cedk7RBD9E9ww2z6BGUYD8Es4fS0OIrzXZWHKGhw==
 
 "@testing-library/dom@^10.4.0":
   version "10.4.0"
@@ -1875,6 +1895,11 @@ cookie-es@^1.2.2:
   resolved "https://registry.yarnpkg.com/cookie-es/-/cookie-es-1.2.2.tgz#18ceef9eb513cac1cb6c14bcbf8bdb2679b34821"
   integrity sha512-+W7VmiVINB+ywl1HGXJXmrqkOhpKrIiVZV6tQuV54ZyQC7MMuBt81Vc336GMLoHBq5hV/F9eXgt5Mnx0Rha5Fg==
 
+cookie-es@^2.0.0:
+  version "2.0.0"
+  resolved "https://registry.yarnpkg.com/cookie-es/-/cookie-es-2.0.0.tgz#ca6163d7ef8686ea6bbdd551f1de575569c1ed69"
+  integrity sha512-RAj4E421UYRgqokKUmotqAwuplYw15qtdXfY+hGzgCJ/MBjCVZcSoHK/kH9kocfjRjcDME7IiDWR/1WX1TM2Pg==
+
 core-js@^3.6.0, core-js@^3.8.3:
   version "3.44.0"
   resolved "https://registry.yarnpkg.com/core-js/-/core-js-3.44.0.tgz#db4fd4fa07933c1d6898c8b112a1119a9336e959"
@@ -2503,6 +2528,11 @@ fdir@^6.4.4, fdir@^6.4.6:
   version "6.4.6"
   resolved "https://registry.yarnpkg.com/fdir/-/fdir-6.4.6.tgz#2b268c0232697063111bbf3f64810a2a741ba281"
   integrity sha512-hiFoqpyZcfNm1yc4u8oWCf9A2c4D3QjCrks3zmoVKVxpQRzmPNar1hUJcBG2RQHvEVGDN+Jm81ZheVLAQMK6+w==
+
+fdir@^6.5.0:
+  version "6.5.0"
+  resolved "https://registry.yarnpkg.com/fdir/-/fdir-6.5.0.tgz#ed2ab967a331ade62f18d077dae192684d50d350"
+  integrity sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg==
 
 fflate@^0.8.1:
   version "0.8.2"
@@ -3997,7 +4027,7 @@ picomatch@^2.0.4, picomatch@^2.2.1, picomatch@^2.3.1:
   resolved "https://registry.yarnpkg.com/picomatch/-/picomatch-2.3.1.tgz#3ba3833733646d9d3e4995946c1365a67fb07a42"
   integrity sha512-JU3teHTNjmE2VCGFzuY8EXzCDVwEqB2a8fsIvwaStHhAWJEeVd1o1QD80CU6+ZdEXXSLbSsuLwJjkCBWqRQUVA==
 
-picomatch@^4.0.2:
+picomatch@^4.0.2, picomatch@^4.0.3:
   version "4.0.3"
   resolved "https://registry.yarnpkg.com/picomatch/-/picomatch-4.0.3.tgz#796c76136d1eead715db1e7bad785dedd695a042"
   integrity sha512-5gTmgEY/sqK6gFXLIsQNH19lWb4ebPDLA4SdLP7dsWkIXHWlG66oPuVvXSGFPppYZz8ZDZq0dYYrbHfBCVUb1Q==
@@ -4668,6 +4698,14 @@ tinyglobby@^0.2.14:
   dependencies:
     fdir "^6.4.4"
     picomatch "^4.0.2"
+
+tinyglobby@^0.2.15:
+  version "0.2.15"
+  resolved "https://registry.yarnpkg.com/tinyglobby/-/tinyglobby-0.2.15.tgz#e228dd1e638cea993d2fdb4fcd2d4602a79951c2"
+  integrity sha512-j2Zq4NyQYG5XMST4cbs02Ak8iJUdxRM0XI5QyxXuZOzKOINmWurp3smXu3y5wDcJrptwpSjgXHzIQxR0omXljQ==
+  dependencies:
+    fdir "^6.5.0"
+    picomatch "^4.0.3"
 
 tinypool@^1.1.1:
   version "1.1.1"
